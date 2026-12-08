@@ -92,11 +92,7 @@ function LinkExample({
   children,
   ...props
 }: PropsWithChildren<{ [key: string]: unknown }>) {
-  return (
-    <a {...props} aria-label="Not just any link, a LinkExample link">
-      {children}
-    </a>
-  );
+  return <a {...props}>{children}</a>;
 }
 
 /**

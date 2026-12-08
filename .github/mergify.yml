@@ -20,6 +20,7 @@ pull_request_rules:
     conditions:
       - -closed
       - -draft
+      - author!=dependabot[bot]
     actions:
       request_reviews:
         teams:
