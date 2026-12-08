@@ -3,6 +3,7 @@
   "version": "9.4.1",
   "description": "WRAP's design system",
   "scripts": {
+    "prebuild": "node ./scripts/export-components.js",
     "build": "node ./scripts/build.js",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
