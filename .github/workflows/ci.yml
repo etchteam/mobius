@@ -8,7 +8,7 @@ on:
 env:
   HUSKY: 0
 permissions:
-  contents: read
+  contents: none
 jobs:
   build:
     strategy:
@@ -32,6 +32,8 @@ jobs:
         version: [22, 24, 26]
     name: 🧪 A11y tests
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
