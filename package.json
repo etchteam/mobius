@@ -20,8 +20,8 @@
     "chromatic": "chromatic --exit-zero-on-changes"
   },
   "engines": {
-    "npm": "^9 || ^10 || ^11",
-    "node": "^18 || ^20 || ^22 || ^24"
+    "npm": "^10 || ^11",
+    "node": "^22 || ^24 || ^26"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [

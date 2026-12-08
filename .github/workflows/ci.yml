@@ -13,7 +13,7 @@ jobs:
   build:
     strategy:
       matrix:
-        version: [18, 20, 22]
+        version: [22, 24, 26]
     name: 🏗️ Build
     runs-on: ubuntu-latest
     permissions:
@@ -29,7 +29,7 @@ jobs:
   test:
     strategy:
       matrix:
-        version: [18, 20, 22]
+        version: [22, 24, 26]
     name: 🧪 A11y tests
     runs-on: ubuntu-latest
     steps:
