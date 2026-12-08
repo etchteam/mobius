@@ -1,3 +1,26 @@
+## <small>9.4.2 (2026-12-08)</small>
+
+* fix!: drop node 22 support ([f7f02b0](https://github.com/etchteam/mobius/commit/f7f02b0))
+* Merge pull request #354 from etchteam/dependabot/npm_and_yarn/postcss-8.5.29 ([27e2f42](https://github.com/etchteam/mobius/commit/27e2f42)), closes [#354](https://github.com/etchteam/mobius/issues/354)
+* Merge pull request #355 from etchteam/dependabot/npm_and_yarn/multi-1a088c7599 ([a50a427](https://github.com/etchteam/mobius/commit/a50a427)), closes [#355](https://github.com/etchteam/mobius/issues/355)
+* Merge pull request #356 from etchteam/dependabot/npm_and_yarn/multi-b2a851e25a ([3f5b100](https://github.com/etchteam/mobius/commit/3f5b100)), closes [#356](https://github.com/etchteam/mobius/issues/356)
+* Merge pull request #365 from etchteam/fix-mergify-config ([8ee2136](https://github.com/etchteam/mobius/commit/8ee2136)), closes [#365](https://github.com/etchteam/mobius/issues/365)
+* fix: remove mismatched aria-label from Button story ([dd67b30](https://github.com/etchteam/mobius/commit/dd67b30))
+* ci: do not ask devs for reviews on dependabot prs ([1a3486e](https://github.com/etchteam/mobius/commit/1a3486e))
+* ci: do not install scripts ([fbfdbde](https://github.com/etchteam/mobius/commit/fbfdbde))
+* ci: move to action lock files ([dc009e3](https://github.com/etchteam/mobius/commit/dc009e3))
+* ci: reduce default permissions ([a980497](https://github.com/etchteam/mobius/commit/a980497))
+* ci: remove chromatic as we no longer use it ([4091658](https://github.com/etchteam/mobius/commit/4091658))
+* ci: run ci on main push to get better caching ([4c26e13](https://github.com/etchteam/mobius/commit/4c26e13))
+* ci: run local playwright, upgrade axe-playwright ([a60e3c6](https://github.com/etchteam/mobius/commit/a60e3c6))
+* ci: update supported node versions ([ceea0bd](https://github.com/etchteam/mobius/commit/ceea0bd))
+* style: add missing spaces ([72a6b73](https://github.com/etchteam/mobius/commit/72a6b73))
+* build: allow any node 24 ([24295d9](https://github.com/etchteam/mobius/commit/24295d9))
+* build: remove defunct value ([bbcfaae](https://github.com/etchteam/mobius/commit/bbcfaae))
+* chore: bump @babel/core ([1c07124](https://github.com/etchteam/mobius/commit/1c07124))
+* chore: bump postcss from 8.4.40 to 8.5.29 ([e2343b2](https://github.com/etchteam/mobius/commit/e2343b2))
+* chore: bump serialize-javascript and terser-webpack-plugin ([2baa213](https://github.com/etchteam/mobius/commit/2baa213))
+
 ## <small>9.4.1 (2026-10-23)</small>
 
 * Merge pull request #334 from etchteam/mergify/configuration-deprecated-update ([6042157](https://github.com/etchteam/mobius/commit/6042157)), closes [#334](https://github.com/etchteam/mobius/issues/334)

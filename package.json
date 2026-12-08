@@ -1,6 +1,6 @@
 {
   "name": "@etchteam/mobius",
-  "version": "9.4.1",
+  "version": "9.4.2",
   "description": "WRAP's design system",
   "scripts": {
     "prebuild": "node ./scripts/export-components.js",
