@@ -22,7 +22,7 @@
   },
   "engines": {
     "npm": "^11",
-    "node": "^24 || ^26"
+    "node": "^24 || ^26.15.1"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
