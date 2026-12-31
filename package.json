@@ -70,7 +70,7 @@
     "conventional-changelog-conventionalcommits": "^7.0.0",
     "css-loader": "^6.7.1",
     "eslint": "^8.29.0",
-    "glob": "8.0.3",
+    "glob": "14.0.6",
     "husky": "8.0.1",
     "lint-staged": "15.5.2",
     "mini-css-extract-plugin": "2.7.7",
